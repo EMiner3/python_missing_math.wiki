@@ -2,9 +2,9 @@
 
 ## This small module contains:
 
-### basic low frequency oscillator (lfo)
+### [Low Frequency Oscillator](https://github.com/EMiner3/python_missing_math/wiki/Low-Frequency-Oscillator-(LFO))
 
-### basic insertion sort algorithm
+### [Clamp](https://github.com/EMiner3/python_missing_math/wiki/Clamp)
 
-### basic clamp function
+### [Insertion Sort](https://github.com/EMiner3/python_missing_math/wiki/Insertion-Sort)
 
