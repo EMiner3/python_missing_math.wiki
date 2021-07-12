@@ -2,23 +2,16 @@
 
 ## This small module contains:
 
-## basic low frequency oscillator (lfo)
+# basic low frequency oscillator (lfo)
 
 
 
 
-## basic insertion sort algorithm
-
-### ## Arguments:
-
-array - the array to sort
-Use:
-
-sorts the array from lowest value to highest
+# basic insertion sort algorithm
 
 
 
-## basic clamp function
+# basic clamp function
 
 ### ## Arguments:
 
